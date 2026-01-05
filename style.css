@@ -1,0 +1,167 @@
+ul{
+    display: flex;
+list-style: none;
+justify-content: space-between;
+background-color:#8AA138;
+padding: 30px;
+font-size: 20px;
+list-style: none;
+}
+a{
+    text-decoration: none;
+    color: black;
+}
+a:visited{
+    color: purple;
+}
+a:active{
+    color: red;
+}
+a:hover{
+    color: blue;
+    /* background-color: rgb(190, 19, 139); */
+/* padding: 10px; */
+}
+#main-box{
+    display: flex;
+}
+#cricket-img{
+    border-radius: 50%;
+    height: 356px;
+}
+#cricket-img:hover{
+    transition: ease-in 10s;
+    transform: rotate(360deg);
+}
+h1{
+    text-align: center;
+   
+}
+p{
+    text-align: center;
+}
+   h1::selection , p::selection , h2::selection , li::selection , button::selection{
+    background-color: yellowgreen;
+    color: white;
+}
+#cart{
+display: flex;
+gap: 20px;
+margin-left: 110px;
+
+}
+#cart1 , #cart2{
+    width: 300px;
+    height: 200px;
+    border: 2px solid black;
+    background-color: #dcd8d8;
+    border-radius: 10px;
+box-shadow: 1px 1px 10px gray;
+margin-top: 10px;
+}
+#cart1:hover , #cart2:hover{
+     transition: background-color 1s ease-out, transform 1s ease-out;
+   background-color: #8AA138;
+  transform: scale(1.1); 
+}
+#cart h2{
+    text-align: center;
+}
+#cart button {
+    margin-left: 106px;
+    margin-top: 10px;
+    padding: 10px;
+    height: 40px;
+    width: 85px;
+background-color: yellowgreen;
+color: white;
+border: none;
+}
+#cart button:hover{
+  transition: background-color 1s ease-out, transform 1s ease-out;
+   background-color: rgb(122, 208, 122);
+  transform: scale(1.1);
+}
+
+#para::first-letter{
+    font-size: 50px;
+    color: seagreen;
+}
+#logo{
+      height: 32px;
+    width: 48px;
+    border-radius: 50px;
+}
+input{
+       width: 254px;
+    height: 30px;
+    border: none;
+    background: white;
+    outline: none;
+    padding: 5px;
+}
+input:hover{
+    /* background-color: #8AA138; */
+    color: white;
+cursor: pointer;
+outline: green solid 2px;
+    
+}
+#search{
+     align-items: center;    /* vertically center */
+  border: 1px solid #ccc;
+  width: 300px;
+  /* padding: 5px; */
+  outline: oldlace;
+  margin-top: -8px;
+}
+#search::selection{
+    background-color: yellowgreen;
+}
+i{
+  margin-right: 8px;
+  font-size: 18px;
+  justify-content: center;
+  align-items: center;
+  
+}
+#stadium{
+        width: 100%;
+       height: 458px;
+        /* position: relative; */
+        margin-top: -22px;
+}
+#trans{
+      background-color: rgb(210 201 201);;
+    height: 127px;
+    width: 493px;
+     margin-top: -333px;
+    margin-left: 365px; 
+    position: absolute;
+}
+#trans h2{
+    text-align: center;
+    margin-top: 10px;
+}
+#trans button {
+    margin-left: 200px;
+   margin-top: -9px;
+    padding: 5px;
+    height: 30px;
+    width: 85px;
+background-color: yellowgreen;
+color: white;
+border: none;
+}
+#trans button:hover{
+  transition: background-color 1s ease-out, transform 1s ease-out;
+   background-color: rgb(122, 208, 122);
+  transform: scale(1.1);
+}
+#stadpp{
+    background-color: yellowgreen;
+    margin-top: -20px;
+}
+img::selection{
+    background-color: yellowgreen;
+}
